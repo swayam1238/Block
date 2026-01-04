@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/multer": "^2.0.0",
+    "@types/natural": "^5.1.5",
+    "compromise": "^14.14.4",
+    "multer": "^2.0.2",
+    "natural": "^8.1.0",
+    "openai": "^5.16.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "ethers": "^6.15.0"
+  }
+}

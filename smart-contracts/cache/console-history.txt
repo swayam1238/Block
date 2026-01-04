@@ -1,0 +1,2 @@
+node test-contract-functions.js
+npx hardhat compile
